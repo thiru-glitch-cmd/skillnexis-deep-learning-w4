@@ -1,0 +1,82 @@
+{
+  "source": "TrashNet (garythung/trashnet, dataset-resized.zip)",
+  "selected_classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic"
+  ],
+  "seed": 42,
+  "dhash_hamming_threshold": 4,
+  "deduplication": {
+    "raw_counts": {
+      "cardboard": 403,
+      "glass": 501,
+      "metal": 410,
+      "paper": 594,
+      "plastic": 482
+    },
+    "exact_duplicates_removed": {
+      "cardboard": 0,
+      "glass": 0,
+      "metal": 1,
+      "paper": 0,
+      "plastic": 2
+    },
+    "near_duplicates_removed": {
+      "cardboard": 8,
+      "glass": 8,
+      "metal": 6,
+      "paper": 39,
+      "plastic": 16
+    },
+    "corrupt_images_removed": {
+      "cardboard": 0,
+      "glass": 0,
+      "metal": 0,
+      "paper": 0,
+      "plastic": 0
+    },
+    "clean_counts": {
+      "cardboard": 395,
+      "glass": 493,
+      "metal": 403,
+      "paper": 555,
+      "plastic": 464
+    }
+  },
+  "split_counts": {
+    "train": {
+      "cardboard": 276,
+      "glass": 345,
+      "metal": 282,
+      "paper": 389,
+      "plastic": 325
+    },
+    "val": {
+      "cardboard": 60,
+      "glass": 74,
+      "metal": 60,
+      "paper": 83,
+      "plastic": 69
+    },
+    "test": {
+      "cardboard": 59,
+      "glass": 74,
+      "metal": 61,
+      "paper": 83,
+      "plastic": 70
+    }
+  },
+  "split_totals": {
+    "train": 1617,
+    "val": 346,
+    "test": 347
+  },
+  "total_clean_images": 2310,
+  "leakage_verification": {
+    "exact_cross_split_overlap": 0,
+    "near_cross_split_overlap": 0
+  }
+}

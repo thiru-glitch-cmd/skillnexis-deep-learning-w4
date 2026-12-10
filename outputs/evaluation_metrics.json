@@ -1,0 +1,291 @@
+{
+  "test_size": 347,
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic"
+  ],
+  "baseline_cnn": {
+    "test_accuracy": 0.7233,
+    "classification_report": {
+      "cardboard": {
+        "precision": 0.9361702127659575,
+        "recall": 0.7457627118644068,
+        "f1-score": 0.8301886792452831,
+        "support": 59.0
+      },
+      "glass": {
+        "precision": 0.6039603960396039,
+        "recall": 0.8243243243243243,
+        "f1-score": 0.6971428571428572,
+        "support": 74.0
+      },
+      "metal": {
+        "precision": 0.7837837837837838,
+        "recall": 0.47540983606557374,
+        "f1-score": 0.5918367346938775,
+        "support": 61.0
+      },
+      "paper": {
+        "precision": 0.7528089887640449,
+        "recall": 0.8072289156626506,
+        "f1-score": 0.7790697674418605,
+        "support": 83.0
+      },
+      "plastic": {
+        "precision": 0.684931506849315,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.6993006993006993,
+        "support": 70.0
+      },
+      "accuracy": 0.723342939481268,
+      "macro avg": {
+        "precision": 0.752330977640541,
+        "recall": 0.7134023004405339,
+        "f1-score": 0.7195077475649155,
+        "support": 347.0
+      },
+      "weighted avg": {
+        "precision": 0.7439950265642674,
+        "recall": 0.723342939481268,
+        "f1-score": 0.7212841036573288,
+        "support": 347.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        44,
+        5,
+        2,
+        3,
+        5
+      ],
+      [
+        1,
+        61,
+        1,
+        4,
+        7
+      ],
+      [
+        0,
+        18,
+        29,
+        7,
+        7
+      ],
+      [
+        1,
+        8,
+        3,
+        67,
+        4
+      ],
+      [
+        1,
+        9,
+        2,
+        8,
+        50
+      ]
+    ]
+  },
+  "improved_cnn": {
+    "test_accuracy": 0.9366,
+    "classification_report": {
+      "cardboard": {
+        "precision": 1.0,
+        "recall": 0.9491525423728814,
+        "f1-score": 0.9739130434782609,
+        "support": 59.0
+      },
+      "glass": {
+        "precision": 0.918918918918919,
+        "recall": 0.918918918918919,
+        "f1-score": 0.918918918918919,
+        "support": 74.0
+      },
+      "metal": {
+        "precision": 0.9,
+        "recall": 0.8852459016393442,
+        "f1-score": 0.8925619834710744,
+        "support": 61.0
+      },
+      "paper": {
+        "precision": 0.9222222222222223,
+        "recall": 1.0,
+        "f1-score": 0.9595375722543352,
+        "support": 83.0
+      },
+      "plastic": {
+        "precision": 0.9552238805970149,
+        "recall": 0.9142857142857143,
+        "f1-score": 0.9343065693430657,
+        "support": 70.0
+      },
+      "accuracy": 0.9365994236311239,
+      "macro avg": {
+        "precision": 0.9392730043476313,
+        "recall": 0.9335206154433718,
+        "f1-score": 0.935847617493131,
+        "support": 347.0
+      },
+      "weighted avg": {
+        "precision": 0.9374931299315143,
+        "recall": 0.9365994236311239,
+        "f1-score": 0.9364559910895601,
+        "support": 347.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        56,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        68,
+        5,
+        0,
+        1
+      ],
+      [
+        0,
+        3,
+        54,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        83,
+        0
+      ],
+      [
+        0,
+        3,
+        1,
+        2,
+        64
+      ]
+    ]
+  },
+  "improved_failure_count": 22,
+  "top_failure_examples": [
+    {
+      "path": "D:\\SkillNexis\\DeepLearning\\week4\\data\\splits\\test\\cardboard\\cardboard286.jpg",
+      "filename": "cardboard286.jpg",
+      "true_label": "cardboard",
+      "pred_label": "paper",
+      "confidence": 0.9063,
+      "baseline_pred": "metal",
+      "baseline_confidence": 0.7163
+    },
+    {
+      "path": "D:\\SkillNexis\\DeepLearning\\week4\\data\\splits\\test\\cardboard\\cardboard33.jpg",
+      "filename": "cardboard33.jpg",
+      "true_label": "cardboard",
+      "pred_label": "paper",
+      "confidence": 0.8828,
+      "baseline_pred": "glass",
+      "baseline_confidence": 0.7659
+    },
+    {
+      "path": "D:\\SkillNexis\\DeepLearning\\week4\\data\\splits\\test\\metal\\metal338.jpg",
+      "filename": "metal338.jpg",
+      "true_label": "metal",
+      "pred_label": "glass",
+      "confidence": 0.8792,
+      "baseline_pred": "glass",
+      "baseline_confidence": 0.9534
+    },
+    {
+      "path": "D:\\SkillNexis\\DeepLearning\\week4\\data\\splits\\test\\plastic\\plastic177.jpg",
+      "filename": "plastic177.jpg",
+      "true_label": "plastic",
+      "pred_label": "glass",
+      "confidence": 0.8562,
+      "baseline_pred": "plastic",
+      "baseline_confidence": 0.5631
+    },
+    {
+      "path": "D:\\SkillNexis\\DeepLearning\\week4\\data\\splits\\test\\glass\\glass274.jpg",
+      "filename": "glass274.jpg",
+      "true_label": "glass",
+      "pred_label": "metal",
+      "confidence": 0.7766,
+      "baseline_pred": "glass",
+      "baseline_confidence": 0.6487
+    },
+    {
+      "path": "D:\\SkillNexis\\DeepLearning\\week4\\data\\splits\\test\\glass\\glass102.jpg",
+      "filename": "glass102.jpg",
+      "true_label": "glass",
+      "pred_label": "plastic",
+      "confidence": 0.7593,
+      "baseline_pred": "glass",
+      "baseline_confidence": 0.7772
+    },
+    {
+      "path": "D:\\SkillNexis\\DeepLearning\\week4\\data\\splits\\test\\cardboard\\cardboard144.jpg",
+      "filename": "cardboard144.jpg",
+      "true_label": "cardboard",
+      "pred_label": "paper",
+      "confidence": 0.7485,
+      "baseline_pred": "glass",
+      "baseline_confidence": 0.7224
+    },
+    {
+      "path": "D:\\SkillNexis\\DeepLearning\\week4\\data\\splits\\test\\plastic\\plastic302.jpg",
+      "filename": "plastic302.jpg",
+      "true_label": "plastic",
+      "pred_label": "metal",
+      "confidence": 0.7409,
+      "baseline_pred": "plastic",
+      "baseline_confidence": 0.8255
+    },
+    {
+      "path": "D:\\SkillNexis\\DeepLearning\\week4\\data\\splits\\test\\metal\\metal225.jpg",
+      "filename": "metal225.jpg",
+      "true_label": "metal",
+      "pred_label": "plastic",
+      "confidence": 0.6956,
+      "baseline_pred": "glass",
+      "baseline_confidence": 0.542
+    },
+    {
+      "path": "D:\\SkillNexis\\DeepLearning\\week4\\data\\splits\\test\\plastic\\plastic12.jpg",
+      "filename": "plastic12.jpg",
+      "true_label": "plastic",
+      "pred_label": "paper",
+      "confidence": 0.6843,
+      "baseline_pred": "paper",
+      "baseline_confidence": 0.6258
+    },
+    {
+      "path": "D:\\SkillNexis\\DeepLearning\\week4\\data\\splits\\test\\glass\\glass199.jpg",
+      "filename": "glass199.jpg",
+      "true_label": "glass",
+      "pred_label": "metal",
+      "confidence": 0.6167,
+      "baseline_pred": "cardboard",
+      "baseline_confidence": 0.682
+    },
+    {
+      "path": "D:\\SkillNexis\\DeepLearning\\week4\\data\\splits\\test\\glass\\glass192.jpg",
+      "filename": "glass192.jpg",
+      "true_label": "glass",
+      "pred_label": "metal",
+      "confidence": 0.5932,
+      "baseline_pred": "plastic",
+      "baseline_confidence": 0.5083
+    }
+  ]
+}
